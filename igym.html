@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <!-- webpage title -->
+    <title>iGYM Registration</title>
+    <!-- link css file for styles-->
+    <link rel="stylesheet" href="igym.css">
+</head>
+
+<body> 
+    <!-- main div of the page -->
+    <div class="page">
+        <!-- child div for the registeration form card -->
+        <div class="card">
+            <!--heder content of the card-->
+            <div class="header">
+                <!-- logo form the emojis -->
+                <span class="logo">💪</span>
+                <h2>iGYM</h2>
+                <p>Create your fitness account</p>
+            </div>
+            <!-- registration form  -->
+            <form id="registrationForm">
+                 <!-- basic input field for the registration form -->
+                <label>Full Name</label>
+                <input type="text" id="fullname" placeholder="Enter full name" required>
+
+                <label>Email Address</label>
+                <input type="email" id="email" placeholder="example@email.com" required >
+
+                <label>Username</label>
+                <input type="text" id="username" placeholder="Minimum 5 characters" required>
+
+                <label>Password</label>
+                <input type="password" id="password" placeholder="Strong password" required>
+                  <!-- password rules -->
+                <small class="rules">
+                    Min 8 characters: uppercase, lowercase, number, special character
+                </small>
+
+                <label>Confirm Password</label>
+                <input type="password" id="confirmPassword" placeholder="Confirm password" required>
+
+                <label>Date of Birth</label>
+                <input type="date" id="dateOfBirth" required>
+<!-- dropdown foir the fitness goal -->
+                <label>Fitness Goal</label>
+                <select id="goal" required>
+                    <option value="">Select goal</option>
+                    <option>Lose Weight</option>
+                    <option>Gain Muscle</option>
+                    <option>Stay Fit</option>
+                </select>
+
+                <label>Height (cm)</label>
+                <input type="number" id="height" required>
+
+                <label>Weight (kg)</label>
+                <input type="number" id="weight" required  >
+                <!--checkbox and content -->
+                <div class="checkbox">
+                    <label>
+                        <input type="checkbox" id="terms" required>
+                        <span>I agree to the Terms & Conditions</span>
+                    </label>
+                </div>
+
+                <!-- errors if the rules not followed for input fields-->
+                <p id="error"></p>
+                <!-- submit button for the form -->
+                <button type="submit">Create Account</button>
+
+            </form>
+        </div>
+    </div>
+<!-- link the javascript file  -->
+    <script src="script.js"></script>
+</body>
+
+</html>
